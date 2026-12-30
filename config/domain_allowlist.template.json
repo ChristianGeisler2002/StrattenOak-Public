@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "rules": [],
+  "blocked_categories": ["school", "email", "personal_financial", "unknown_owner", "private_network"],
+  "owner_blocked_domains": [],
+  "required_rule_fields": ["purpose", "exact_https_host", "port", "methods", "exact_paths", "content_types", "max_bytes", "redirect_policy", "authentication_scope", "rate", "owner", "review_expires_at"],
+  "eligible_personal_sites_only": ["linkedin.com", "github.com", "nfinityhq.com"],
+  "note": "Eligibility grants no access. All rules start empty. Independently operated funding sites need owner classification and approval. Browser subresources need separate reviewed rules."
+}

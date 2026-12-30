@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "haiku_model": null,
+  "gpt_model": null,
+  "verified_price_manifest": null,
+  "max_paid_requests_global": 1,
+  "max_same_route_transient_retries": 1,
+  "max_schema_repairs": 1,
+  "allow_fallback_provider": false,
+  "credentials_in_worker_processes": false,
+  "status": "NO_PROVIDER_TRANSPORT_SHIPPED; PRICE/MODEL/ACCOUNT/OPT-IN REVIEW REQUIRED"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "default": "ollama",
+  "cloud_enabled": false,
+  "allow_fallback": false,
+  "providers": {
+    "ollama": {"enabled": true, "model": "qwen2.5:0.5b"},
+    "openai": {"enabled": false, "model": null, "credential_ref": "openai"},
+    "anthropic": {"enabled": false, "model": null, "credential_ref": "anthropic"}
+  }
+}

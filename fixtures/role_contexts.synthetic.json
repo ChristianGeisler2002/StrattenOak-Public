@@ -1,0 +1,594 @@
+{
+  "A1": {
+    "career_profile": {
+      "facts": {
+        "available_hours": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-available_hours",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": 20
+        },
+        "employment_types": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-employment_types",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "contract"
+          ]
+        },
+        "experience_years": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-experience_years",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": 2
+        },
+        "permitted_locations": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-permitted_locations",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "US"
+          ]
+        },
+        "remote_preference": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-remote_preference",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "remote"
+        },
+        "role_families": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-role_families",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "engineering"
+          ]
+        },
+        "skills": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-skills",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "Python",
+            "testing"
+          ]
+        },
+        "timezones": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-timezones",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "America/New_York"
+          ]
+        }
+      },
+      "version": "SYNTHETIC-1"
+    },
+    "jobs": [
+      {
+        "currency": "USD",
+        "employer_key": "fictional-employer",
+        "employment_type": "contract",
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "experience_years": 1,
+        "hours_per_week": 10,
+        "id": "job-match",
+        "location": "US",
+        "pay_min": 30,
+        "pay_period": "hour",
+        "posting_id": "J1",
+        "remote": true,
+        "required_skills": [
+          "Python"
+        ],
+        "role_family": "engineering",
+        "role_title": "Synthetic Python contract",
+        "source_category": "independent",
+        "timezone": "America/New_York",
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "currency": "USD",
+        "employer_key": "fictional-employer",
+        "employment_type": "contract",
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "experience_years": 1,
+        "hours_per_week": 10,
+        "id": "job-region-mismatch",
+        "location": "CA",
+        "pay_min": 30,
+        "pay_period": "hour",
+        "posting_id": "J2",
+        "remote": true,
+        "required_skills": [
+          "Python"
+        ],
+        "role_family": "engineering",
+        "role_title": "Synthetic Python contract",
+        "source_category": "independent",
+        "timezone": "America/New_York",
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "closed": true,
+        "currency": "USD",
+        "employer_key": "fictional-employer",
+        "employment_type": "contract",
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "experience_years": 1,
+        "hours_per_week": 10,
+        "id": "job-closed",
+        "location": "US",
+        "pay_min": 30,
+        "pay_period": "hour",
+        "posting_id": "J3",
+        "remote": true,
+        "required_skills": [
+          "Python"
+        ],
+        "role_family": "engineering",
+        "role_title": "Synthetic Python contract",
+        "source_category": "independent",
+        "timezone": "America/New_York",
+        "url": "https://fixtures.example/opportunity"
+      }
+    ],
+    "now": "2026-10-26T16:00:00Z"
+  },
+  "A2": {
+    "funding_profile": {
+      "facts": {
+        "project_description": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-project_description",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "a fictional neighborhood repair workshop"
+        },
+        "residency": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-residency",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "US"
+        }
+      },
+      "version": "SYNTHETIC-1"
+    },
+    "now": "2026-10-26T16:00:00Z",
+    "programs": [
+      {
+        "cycle_id": "2026-autumn",
+        "deadline_at": "2026-11-01T17:00:00Z",
+        "deadline_raw": "November 1, 2026 at 12:00 Eastern",
+        "eligibility_rules": [
+          {
+            "evidence_ref": "fixture-rule-1",
+            "fact": "residency",
+            "operator": "eq",
+            "required": "US"
+          }
+        ],
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "fees_cents": 0,
+        "id": "funding-current",
+        "provider_key": "fictional-foundation",
+        "source_category": "independent",
+        "timezone_verified": true,
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "cycle_id": "2026-other",
+        "deadline_at": "2026-11-01T17:00:00Z",
+        "deadline_raw": "November 1, 2026 at 12:00 Eastern",
+        "eligibility_rules": [
+          {
+            "evidence_ref": "fixture-rule-2",
+            "fact": "residency",
+            "operator": "eq",
+            "required": "CA"
+          }
+        ],
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "fees_cents": 0,
+        "id": "funding-ineligible",
+        "provider_key": "fictional-foundation",
+        "source_category": "independent",
+        "timezone_verified": true,
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "cycle_id": "2026-third",
+        "deadline_at": "2026-11-01T17:00:00Z",
+        "deadline_raw": "November 1, 2026 at 12:00 Eastern",
+        "eligibility_rules": [
+          {
+            "evidence_ref": "fixture-rule-3",
+            "fact": "business_age",
+            "operator": "gte",
+            "required": 2
+          }
+        ],
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "fees_cents": 0,
+        "id": "funding-unknown",
+        "provider_key": "fictional-foundation",
+        "source_category": "independent",
+        "timezone_verified": true,
+        "url": "https://fixtures.example/opportunity"
+      }
+    ]
+  },
+  "A3": {
+    "arbitrage_profile": {
+      "facts": {
+        "available_hours": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-available_hours",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": 4
+        },
+        "capital_ceiling": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-capital_ceiling",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "20"
+        },
+        "categories": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-categories",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "digital services"
+          ]
+        },
+        "exclusions": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-exclusions",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "financial accounts"
+          ]
+        },
+        "fulfillment_capacity": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-fulfillment_capacity",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": 1
+        },
+        "labor_hourly_value": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-labor_hourly_value",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "15"
+        },
+        "max_loss": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-max_loss",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "10"
+        },
+        "skills": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-skills",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "testing"
+          ]
+        }
+      },
+      "version": "SYNTHETIC-1"
+    },
+    "leads": [
+      {
+        "buyer_type": "small business",
+        "direct_request": true,
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "id": "lead-current",
+        "intent": "hire_request",
+        "need_by": "2026-11-02T16:00:00Z",
+        "published_at": "2026-10-25T16:00:00Z",
+        "region": "US",
+        "requested_service": "website testing",
+        "required_capacity": 1,
+        "source_category": "independent",
+        "source_record_id": "fictional-post-1",
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "buyer_type": "small business",
+        "direct_request": true,
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "id": "lead-duplicate",
+        "intent": "hire_request",
+        "need_by": "2026-11-02T16:00:00Z",
+        "published_at": "2026-10-25T16:00:00Z",
+        "region": "US",
+        "requested_service": "website testing",
+        "required_capacity": 1,
+        "source_category": "independent",
+        "source_record_id": "fictional-post-1",
+        "url": "https://fixtures.example/opportunity"
+      },
+      {
+        "buyer_type": "small business",
+        "direct_request": true,
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "id": "lead-keyword",
+        "intent": "keyword",
+        "need_by": "2026-11-02T16:00:00Z",
+        "published_at": "2026-10-25T16:00:00Z",
+        "region": "US",
+        "requested_service": "website testing",
+        "required_capacity": 1,
+        "source_category": "independent",
+        "source_record_id": "fictional-post-2",
+        "url": "https://fixtures.example/opportunity"
+      }
+    ],
+    "now": "2026-10-26T16:00:00Z",
+    "offer_profile": {
+      "facts": {
+        "buyer_types": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-buyer_types",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "small business"
+          ]
+        },
+        "delivery_capacity": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-delivery_capacity",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": 2
+        },
+        "exclusions": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-exclusions",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": []
+        },
+        "proof": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-proof",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "fixture-capability"
+          ]
+        },
+        "regions": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-regions",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": [
+            "US"
+          ]
+        },
+        "service": {
+          "allowed_outbound_use": true,
+          "artifact_ref": "fixture-fact-service",
+          "confirmed_at": "2026-10-25T16:00:00Z",
+          "value": "website testing"
+        }
+      },
+      "version": "SYNTHETIC-1"
+    },
+    "plans": [
+      {
+        "activities": [
+          "manual validation"
+        ],
+        "buy_terms": {
+          "available": true,
+          "condition": "reviewed specification",
+          "currency": "USD",
+          "delivery_terms": "one unit within one week",
+          "evidence_ref": "fixture-quote",
+          "expires_at": "2026-11-01T16:00:00Z",
+          "market": "US",
+          "observed_at": "2026-10-25T16:00:00Z",
+          "product": "synthetic digital service unit",
+          "quantity": 1
+        },
+        "capital_required": "10",
+        "cash_exposure": "10",
+        "category": "digital services",
+        "compatible_terms": true,
+        "costs": {
+          "acquisition": {
+            "amount": "10",
+            "evidence_ref": "fixture-cost-acquisition"
+          },
+          "chargeback_allowance": {
+            "amount": "1",
+            "evidence_ref": "fixture-cost-chargeback_allowance"
+          },
+          "fulfillment": {
+            "amount": "2",
+            "evidence_ref": "fixture-cost-fulfillment"
+          },
+          "payment_fees": {
+            "amount": "1",
+            "evidence_ref": "fixture-cost-payment_fees"
+          },
+          "platform_fees": {
+            "amount": "3",
+            "evidence_ref": "fixture-cost-platform_fees"
+          },
+          "refund_allowance": {
+            "amount": "2",
+            "evidence_ref": "fixture-cost-refund_allowance"
+          },
+          "shipping": {
+            "amount": "4",
+            "evidence_ref": "fixture-cost-shipping"
+          },
+          "subscriptions": {
+            "amount": "0",
+            "evidence_ref": "fixture-cost-subscriptions"
+          },
+          "tax_allowance": {
+            "amount": "1",
+            "evidence_ref": "fixture-cost-tax_allowance"
+          },
+          "tool_cost": {
+            "amount": "0",
+            "evidence_ref": "fixture-cost-tool_cost"
+          }
+        },
+        "counterparty_verified": true,
+        "currency": "USD",
+        "demand_evidence_refs": [
+          "fixture-demand"
+        ],
+        "evidence": [
+          {
+            "expires_at": "2026-11-01T16:00:00Z",
+            "id": "fixture-evidence-1",
+            "observed_at": "2026-10-25T16:00:00Z",
+            "source_approved": true,
+            "terms_verified": true
+          }
+        ],
+        "fulfillment_units": 1,
+        "fulfillment_verified": true,
+        "id": "plan-cost-rejection",
+        "labor_hours": "0.5",
+        "licenses_verified": true,
+        "manual_steps": [
+          "Owner decides independently; no execution authorized"
+        ],
+        "mechanism": "price_arbitrage",
+        "platform_use_permitted": true,
+        "price_evidence_type": "executable_terms",
+        "required_skills": [
+          "testing"
+        ],
+        "returns_verified": true,
+        "rights_verified": true,
+        "sell_terms": {
+          "available": true,
+          "condition": "reviewed specification",
+          "currency": "USD",
+          "delivery_terms": "one unit within one week",
+          "evidence_ref": "fixture-quote",
+          "expires_at": "2026-11-01T16:00:00Z",
+          "market": "US",
+          "observed_at": "2026-10-25T16:00:00Z",
+          "product": "synthetic digital service unit",
+          "quantity": 1
+        },
+        "source_category": "independent",
+        "sourcing_evidence_refs": [
+          "fixture-source"
+        ],
+        "stop_conditions": [
+          "Any cost or permission uncertainty"
+        ],
+        "success_criteria": [
+          "Matched written terms"
+        ],
+        "unit_price": "20",
+        "url": "https://fixtures.example/opportunity",
+        "validation_steps": [
+          "Owner reviews a no-spend demand check"
+        ]
+      }
+    ]
+  },
+  "A4": {
+    "attributable_benefit": "0",
+    "health_state": "PAUSED",
+    "included_cost": "0",
+    "metric_events": [
+      {
+        "demo": true,
+        "event_id": "fixture-event-1",
+        "kind": "qualified_lead",
+        "producer": "trusted_verifier",
+        "role_id": "A3"
+      }
+    ],
+    "money_records": [
+      {
+        "amount": "5000",
+        "currency": "USD",
+        "kind": "pipeline_estimate"
+      }
+    ],
+    "now": "2026-10-26T16:00:00Z",
+    "unknown_actions": 1,
+    "unknown_charges": 1
+  }
+}

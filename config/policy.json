@@ -1,0 +1,65 @@
+{
+  "policy_version": "1.1",
+  "implementation_version": "0.3.0",
+  "mode": "OFFLINE_FIXTURE_ONLY",
+  "live_enabled": false,
+  "external_actions_enabled": false,
+  "telegram_enabled": false,
+  "blender_enabled": false,
+  "spending_enabled": false,
+  "effective_daily_cost_microusd": 0,
+  "effective_monthly_cost_microusd": 0,
+  "token_day_timezone": "UTC",
+  "reporting_timezone": "America/New_York",
+  "daily_token_limits": {
+    "A1": {
+      "input": 30000,
+      "output": 5000
+    },
+    "A2": {
+      "input": 25000,
+      "output": 4000
+    },
+    "A3": {
+      "input": 35000,
+      "output": 6000
+    },
+    "A4": {
+      "input": 10000,
+      "output": 2000
+    }
+  },
+  "proposed_live_cost_limits_microusd": {
+    "global_utc_day": 1000000,
+    "global_utc_month": 20000000,
+    "role_utc_day": {
+      "A1": 300000,
+      "A2": 250000,
+      "A3": 300000,
+      "A4": 100000
+    },
+    "unallocated_reserve": 50000,
+    "enabled": false
+  },
+  "storage": {
+    "requested_project_path": "D:\\StrattenOak\\backend",
+    "archive_project_path": "D:\\StrattenOak",
+    "observed_volume_label": "Expansion",
+    "observed_filesystem": "exFAT",
+    "persistent_acls_available": false,
+    "deployment_storage_approved": false,
+    "virtual_disk_design": "DEFERRED_BY_OWNER",
+    "layout_manifest": "config/storage_layout.json"
+  },
+  "deployment_blockers": [
+    "SOURCE_EXFAT_HAS_NO_PERSISTENT_ACLS",
+    "ARCHIVE_EXFAT_HAS_NO_PERSISTENT_ACLS",
+    "EQUIVALENT_OS_ISOLATION_NOT_ESTABLISHED_VM_DEFERRED",
+    "ACTUAL_MOUNTS_EGRESS_AND_RESOURCE_LIMITS_NOT_TESTED",
+    "OPENCLAW_RELEASE_SCHEMA_AND_DIGEST_NOT_PINNED",
+    "LIVE_ADAPTERS_NOT_IMPLEMENTED_OR_ENABLED",
+    "ACTUAL_SCENE_SCRIPT_ASSET_RIG_AND_BINDING_REVIEW_PENDING",
+    "CURRENT_AVAILABLE_MEMORY_BELOW_BLENDER_RESERVE"
+  ],
+  "local_synthetic_development_authorized": true
+}

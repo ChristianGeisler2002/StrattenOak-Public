@@ -1,0 +1,9 @@
+# No pip dependencies. Run directly from the extracted source directory.
+# Tested runtime (not installed by this package): CPython 3.14.4 Windows.
+# Runtime source uses standard-library modules only.
+# Bundled non-executable data:
+# tzdata==2026.5 / America/New_York TZif
+# sha256:d7f2206b3a45989fc9ad63d558922532fa7352280d5f87176bf1db79cb1d1fa9
+# Apache-2.0 license texts: config/tzdata/licenses/
+# OpenClaw/model/provider/Telegram/Blender runtime dependencies are NOT selected,
+# installed or activated. They require a separately reviewed lockfile at staging.

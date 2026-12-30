@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "fixed_role_count": 4,
+  "source_specification": "Stratten Oak v1.1",
+  "mode": "offline",
+  "timezone": "America/New_York",
+  "token_day_timezone": "UTC",
+  "performance_targets_approved": false,
+  "token_time_enabled": false,
+  "roles": {
+    "A1": {
+      "id": "career_hunter", "display_name": "Career Hunter", "office": "A1", "color": "blue",
+      "daily_input_max": 30000, "daily_output_max": 5000,
+      "proposal_only": {"verified_jobs_day": 3, "verified_jobs_week": 15, "verified_jobs_month": 60, "new_drafts_day_max": 1},
+      "typed_operations": ["discover_jobs", "verify_job", "build_packet", "request_approval", "read_execution_result"],
+      "hobby": "fictional_product_pitch_or_career_microstory", "friday_start": "16:00", "friday_end": "16:30"
+    },
+    "A2": {
+      "id": "funding_scout", "display_name": "Funding Scout", "office": "A2", "color": "green",
+      "daily_input_max": 25000, "daily_output_max": 4000,
+      "proposal_only": {"verified_opportunities_day": 1, "verified_opportunities_week": 5, "verified_opportunities_month": 20, "new_drafts_week_max": 2},
+      "typed_operations": ["discover_funding", "evaluate_eligibility", "build_funding_packet", "request_approval", "read_execution_result"],
+      "hobby": "fictional_socially_beneficial_invention", "friday_start": "16:30", "friday_end": "17:00"
+    },
+    "A3": {
+      "id": "opportunity_radar", "display_name": "Opportunity Radar", "office": "A3", "color": "orange_red",
+      "daily_input_max": 35000, "daily_output_max": 6000,
+      "proposal_only": {"qualified_leads_week": 8, "researched_candidate_plans_week": 1, "raw_ideas_week_max": 5, "lead_work_percent": 70, "plan_work_percent": 30},
+      "typed_operations": ["lead_research", "arbitrage_research", "prepare_reviewable_plan", "request_approval", "read_execution_result"],
+      "hobby": "fictional_political_horror_microfiction", "friday_start": "17:00", "friday_end": "17:30",
+      "tracks_share_one_budget": true, "transactions_enabled": false
+    },
+    "A4": {
+      "id": "supervisor", "display_name": "Supervisor", "office": "A4", "color": "purple",
+      "daily_input_max": 10000, "daily_output_max": 2000,
+      "proposal_only": {"daily_digests_week": 5, "weekly_reviews_week": 1, "monthly_reviews_month": 1},
+      "typed_operations": ["read_metric_snapshot", "read_redacted_blockers", "prepare_report", "propose_policy_change", "request_safe_pause", "enqueue_status_digest"],
+      "hobby": "fictional_ethical_future_technology", "friday_start": "17:30", "friday_end": "18:00",
+      "can_approve_actions": false, "can_change_policy": false
+    }
+  },
+  "total_daily_input_max": 100000,
+  "total_daily_output_max": 17000,
+  "token_time_session": {"max_calls": 2, "max_input_tokens": 3000, "max_output_tokens": 600, "route": "cheap", "shares_daily_budget": true},
+  "tzdata": {"version": "2026.5", "key": "America/New_York", "file": "tzdata/America/New_York", "sha256": "d7f2206b3a45989fc9ad63d558922532fa7352280d5f87176bf1db79cb1d1fa9", "license": "Apache-2.0"}
+}
